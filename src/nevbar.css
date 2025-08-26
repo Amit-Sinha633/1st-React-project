@@ -1,0 +1,15 @@
+.style{
+    text-align: center;
+    color: rgb(128, 49, 0);
+    background-Color: lightgrey;
+    padding: "30px";
+    margin: "30px";
+    justify-content: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right:0;
+    width: 100%;
+    justify-content: space-between;
+    
+}
